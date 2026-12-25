@@ -10978,7 +10978,7 @@ render();
           card.type = "button";
           card.className = "comm-card" + (m.destacada ? " comm-card--wide" : "");
           var img = document.createElement("img");
-          img.src = m.imagen.replace("assets/", "assets/thumbs/");
+          img.src = m.destacada ? m.imagen : m.imagen.replace("assets/", "assets/thumbs/");
           img.alt = m.titulo || "Imagen conmemorativa de la comunidad";
           img.loading = "lazy";
           img.decoding = "async";
